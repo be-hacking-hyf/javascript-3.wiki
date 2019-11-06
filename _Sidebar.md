@@ -1,4 +1,4 @@
-[JavaScript 2](Home)   
+[JavaScript 3](Home)   
 
 How To HYF
 * [Navigating this Repo](Navigating-this-repo)
