@@ -3,6 +3,7 @@
     * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
     * Complete and submit your [week 1 project](https://github.com/be-hacking-hyf/javascript-3/tree/master/week-1-project.md)
+    * Work on the recommended practice problems to support this week's project.  While you aren't required to finish them, we will raise an eyebrow if you don't even start.
 2. __Suggested Study__:
     1. Work on some fun side-projects: [JavaScript30, awesome guided projects](https://javascript30.com/)
     1. Begin learning how to run you JavaScript code in terminal using Node.js:
