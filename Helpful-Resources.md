@@ -21,6 +21,17 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 
 ---
 
+## The DOM
+* [super highly recommended tutorial](https://dom-tutorials.appspot.com/static/index.html)
+* [DOM Crash-Course Tutorial](https://www.youtube.com/watch?v=0ik6X4DJKCc)
+* [sort of like JS Tutor, for the DOM](https://software.hixie.ch/utilities/js/live-dom-viewer/)
+* [Inspecting the DOM](https://hackyourfuture.be/inspecting-the-dom/)
+* [more from HYF Amsterdam](https://github.com/HackYourFuture/JavaScript2/blob/master/Week1/README.md)
+* [javascript.info](https://javascript.info/document) (.1 & .2 are enough for now)
+
+
+
+
 ### What is JS?
 * ["Intro" from __JavaScript.info__](https://javascript.info/intro)
 * ["What is JS" from __MDN__](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
