@@ -35,7 +35,7 @@ Come ready with your questions!
 ## The DOM
 
 
-Start the [DOM Manipulation](https://github.com/be-hacking-hyf/javascript-3/tree/master/dom-manipulation) exercises together
+Study the [DOM Manipulation exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/dom-manipulation) together
 
 
 
