@@ -1,27 +1,42 @@
+> [slides from Kevin](https://github.com/be-hacking-hyf/javascript-3/tree/class-5/Slides)
+
+### Agenda
+* [Review Time](#review-time)
+* [Git Practice](#git-practice)
+* [Inheritance & Classes](#inheritance-and-classes)
+* [Homework Prep](#homework-prep)
+
+---
+
+## Review Time
+
+Come ready with your questions!
+
+[TOP](#agenda)
+
+---
+
+## Git Practice
+
+> create a little repo with some built-in conflicts for practicing
+
+[TOP](#agenda)
+
+---
+
+## Inheritance and Classes
+
+* something helpful here
+* Start the [Classes exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/event-loop)
+
+[TOP](#agenda)
+
+---
 
 
+## Homework Prep
 
-
-### JS (working with JS in isolated exercises)
-* refactoring between pure functions and object methods
-    * not as scary as it sounds, just replace arguments and return values with ```this.```!
-    * object methods allow you to define what users can do to your data
-* using immutable array methods 
-* comfort with the TDD format of testing
-
-### projecting (understanding JS in web pages)
-* understand User Interface vs. Core Data and Logic
-* organizing your applications with objects
-    * application _state_ is the array stored in your object 
-    * object _methods_ enable user stories -> things user can do with your _state_
-* connecting handlers to the DOM
-    * reading values from input fields by _id_
-    * connecting handlers to buttons with _click events_
-
-### Git & GitHub
-* pulling and pushing from terminal
-* branching in terminal
-* fixing simple conflicts from terminal
-
-
-> As in the last module, homework and projects will be completed and submitted using GitHub.  
+* Start an empty repository called ```name-of-tutorial```
+* Create an issue for this week's project
+    * ```YourName: js-3, week 3 project```
+* Study [built-with-branches](https://github.com/HackYourFutureBelgium/built-with-branches) to understand more of what we expect you to submit for this week's project
