@@ -1,15 +1,47 @@
+### Agenda
+* [Review Time](#review-time)
+* [Git Practice](#git-practice)
+* [The DOM](#the-dom)
+* [Homework Prep](#homework-prep)
+
+---
+
+## Review Time
+
+Come ready with your questions!
+
+[TOP](#agenda)
+
+---
+
+## Git Practice
+
+> create a little repo with some built-in conflicts for practicing
+
+[TOP](#agenda)
+
+---
+
+## DevTools
+
+* [Navigating directories from the browser](https://www.techjunkie.com/browse-and-open-folders-files-chrome/)
+* [Chrome Debugger](https://javascript.info/debugging-chrome)
+* [inspecting the DOM](hackyourfuture.be/inspecting-the-dom/)
+
+[TOP](#agenda)
+
+---
+
+## The DOM
 
 
-inspecting the dom  
-viewing source in debugger  
-navigating files from the browser  
-start exercises together  
-dom manipulation  
-
-build a little conflicting repo
+Start the [DOM Manipulation](https://github.com/be-hacking-hyf/javascript-3/tree/master/dom-manipulation) exercises together
 
 
-___
+
+[TOP](#agenda)
+
+---
 
 ## Homework Prep
 
