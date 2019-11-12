@@ -4,6 +4,23 @@ In this module, we're stepping it up a bit.  You'll be tracking your progress on
 
 ---
 
+__A template to start your weekly project issues__
+
+```
+Week X Project:
+*  [repository](github.com/<username>/practical-javascript)
+*  [github pages](https://<username>.github.io/practical-javascript)
+- [ ]  [version 1](link to branch for version 1)
+- [ ]  [version 2](link to branch for version 2)
+- [ ]  [version 3](link to branch for version 3)
+- [ ]  ...
+
+Exercises:
+*  [JS 3 repository](https://github.com/<username>/javascript-3)  
+*  [JS 3 live website](https://<username>.github.io/javascript-3/)
+```
+---
+
 ### Submission instructions
 
 1. Fork this repository, you will complete your exercises directly in your fork.  Weekly projects will be done in a separate repository for you to practice using branches to structure your incremental development.
