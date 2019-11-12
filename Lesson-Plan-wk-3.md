@@ -1,5 +1,3 @@
-> [slides from Kevin](https://github.com/be-hacking-hyf/javascript-3/tree/class-5/Slides)
-
 ### Agenda
 * [Review Time](#review-time)
 * [Git Practice](#git-practice)
