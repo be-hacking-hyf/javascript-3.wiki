@@ -1,6 +1,7 @@
 ### Agenda
 * [Review Time](#review-time)
 * [Git Practice](#git-practice)
+* [DevTools 201](#devtools-201)
 * [The DOM](#the-dom)
 * [Homework Prep](#homework-prep)
 
@@ -22,7 +23,7 @@ Come ready with your questions!
 
 ---
 
-## DevTools
+## DevTools 201
 
 * [Navigating directories from the browser](https://www.techjunkie.com/browse-and-open-folders-files-chrome/)
 * [Chrome Debugger](https://javascript.info/debugging-chrome)
