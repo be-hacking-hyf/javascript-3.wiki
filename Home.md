@@ -11,7 +11,7 @@ In JavaScript 3 you will pull together all the pieces you learned over the last 
 
 ## Planning Apps
 
-Q. What's the difference between a lot of code that does something, and a real program?
+Q. What's the difference between a lot of code that does something, and a real program?  
 A. Organization!
 
 Through the weekly tutorials and learning about _Classes_ you will learn more deeply how to plan and incrementally develop simple web apps.  Everything you've learned so far about objects & arrays, accessing & manipulating stored data, and solving smaller challenges to complete larger projects will pull together in the first week's project.
