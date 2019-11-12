@@ -6,7 +6,7 @@
     * Work on the recommended practice problems to support this week's project.  While you aren't required to finish them, we will raise an eyebrow if you don't even start.
 2. __Suggested Study__:
     1. Work on some fun side-projects: [JavaScript30, awesome guided projects](https://javascript30.com/)
-    1. Begin learning how to run you JavaScript code in terminal using Node.js:
+    1. Begin learning how to run JavaScript code in terminal using Node.js:
         * [awesome tutorial series](https://www.youtube.com/user/techSithTube/search?query=node.js)
         * [node.js & npm: 101](https://www.youtube.com/watch?v=U8XF6AFGqlc)
         * [using code from different files](https://www.youtube.com/watch?v=teDVlOjOCT0)
