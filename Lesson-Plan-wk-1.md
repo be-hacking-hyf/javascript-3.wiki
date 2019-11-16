@@ -1,9 +1,18 @@
 ### Agenda
+* [Meet your coaches](#meet-your-coaches)
 * [Review Time](#review-time)
 * [Git Practice](#git-practice)
 * [DevTools 201](#devtools-201)
 * [The DOM](#the-dom)
 * [Homework Prep](#homework-prep)
+
+---
+
+## Meet Your Coaches
+
+New coaches meet & greet.
+
+[TOP](#agenda)
 
 ---
 
