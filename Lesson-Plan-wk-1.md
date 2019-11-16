@@ -17,7 +17,7 @@ Come ready with your questions!
 
 ## Git Practice
 
-> create a little repo with some built-in conflicts for practicing
+Split into small groups and try to replicate [bulit-with-branches](https://github.com/HackYourFutureBelgium/built-with-branches)
 
 [TOP](#agenda)
 
