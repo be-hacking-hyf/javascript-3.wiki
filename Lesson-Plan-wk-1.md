@@ -40,7 +40,7 @@ Complete the exercises in your group.
 
 * [Navigating directories from the browser](https://www.techjunkie.com/browse-and-open-folders-files-chrome/)
 * [Chrome Debugger](https://javascript.info/debugging-chrome)
-* [inspecting the DOM](hackyourfuture.be/inspecting-the-dom/)
+* [inspecting the DOM](https://developers.google.com/web/tools/chrome-devtools/dom)
 
 [TOP](#agenda)
 
