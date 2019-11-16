@@ -28,7 +28,9 @@ Some remarks from the homework.
 
 ## Git Practice
 
-Split into small groups and try to replicate [bulit-with-branches](https://github.com/HackYourFutureBelgium/built-with-branches)
+Split into small groups and try to to understand what happened in [bulit-with-branches](https://github.com/Toinne/built-with-branches).
+
+Complete the exercises in your group.
 
 [TOP](#agenda)
 
