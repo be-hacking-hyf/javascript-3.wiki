@@ -19,6 +19,7 @@ New coaches meet & greet.
 ## Review Time
 
 Come ready with your questions!
+Some remarks from the homework.
 
 [TOP](#agenda)
 
