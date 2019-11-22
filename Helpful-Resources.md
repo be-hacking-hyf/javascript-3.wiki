@@ -30,6 +30,8 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 * [javascript.info](https://javascript.info/document) (.1 & .2 are enough for now)
 
 
+### Much Practice:
+* [LambdaSchool Nested Data Exercises](https://github.com/LambdaSchool/Unit-1-JS-Assessment)
 
 
 ### What is JS?
