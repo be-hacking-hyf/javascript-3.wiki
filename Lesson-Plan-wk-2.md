@@ -2,7 +2,6 @@
 
 ### Agenda
 * [Review Time](#review-time)
-* [Git Practice](#git-practice)
 * [The Event Loop](#the-event-loop)
 * [Fetching from APIs](#fetching-from-apis)
 * [Homework Prep](#homework-prep)
@@ -12,14 +11,6 @@
 ## Review Time
 
 Come ready with your questions!
-
-[TOP](#agenda)
-
----
-
-## Git Practice
-
-> create a little repo with some built-in conflicts for practicing
 
 [TOP](#agenda)
 
