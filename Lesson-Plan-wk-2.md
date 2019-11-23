@@ -27,7 +27,7 @@ Come ready with your questions!
 
 ## The Event Loop
 
-* Take a look at [Loupe](latentflip.com/loupe)
+* Take a look at [Loupe](http://latentflip.com/loupe)
 * Start the [Event Loop exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/event-loop)
 
 [TOP](#agenda)
