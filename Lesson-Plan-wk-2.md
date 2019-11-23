@@ -27,7 +27,7 @@ Come ready with your questions!
 
 ## Fetching from APIs
 
-* Start the [Fetching exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/fetching)
+* Start the [Fetching exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/fetching-data)
 
 
 [TOP](#agenda)
