@@ -1,4 +1,3 @@
-> Homework submissions are due by _Friday Morning_!
 
 In this module, we're stepping it up a bit.  You'll be tracking your progress on each week's homework using a [project board](https://help.github.com/en/github/managing-your-work-on-github/about-project-boards) and a code review process similar to many professional review processes.
 
