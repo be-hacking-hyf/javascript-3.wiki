@@ -1,6 +1,7 @@
 ### Agenda
 * [Review Time](#review-time)
 * [Git Practice](#git-practice)
+* [Closures](#closures)
 * [Inheritance & Classes](#inheritance-and-classes)
 * [Homework Prep](#homework-prep)
 
@@ -16,7 +17,15 @@ Come ready with your questions!
 
 ## Git Practice
 
-> create a little repo with some built-in conflicts for practicing
+> update the javascript-3 repository
+
+[TOP](#agenda)
+
+---
+
+## Closure
+
+* Start the [Classes exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/classes-in-class)
 
 [TOP](#agenda)
 
@@ -24,8 +33,7 @@ Come ready with your questions!
 
 ## Inheritance and Classes
 
-* something helpful here
-* Start the [Classes exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/event-loop)
+* Start the [Classes exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/classes-in-class)
 
 [TOP](#agenda)
 
