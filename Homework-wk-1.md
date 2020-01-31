@@ -3,18 +3,26 @@
     * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
     * Complete and submit your [week 1 project](https://github.com/be-hacking-hyf/javascript-3/tree/master/week-1-project.md)
+    * Work on the recommended practice problems to support this week's project.  While you aren't required to finish them, we will raise an eyebrow if you don't even start.	
 2. __Suggested Study__:
     1. Work on some fun side-projects: [JavaScript30, awesome guided projects](https://javascript30.com/)
-    1. https://www.youtube.com/results?search_query=react+code+along Tons of great videos
-
+        * [awesome tutorial series](https://www.youtube.com/user/techSithTube/search?query=node.js)	
+        * [node.js & npm: 101](https://www.youtube.com/watch?v=U8XF6AFGqlc)	
+        * [using code from different files](https://www.youtube.com/watch?v=teDVlOjOCT0)	
+    1. Begin learning how to run JavaScript code in terminal using Node.js:	
+        * Continue learning git and command line	
+        * Keep practicing on [LearnGitBranching](https://learngitbranching.js.org/). the better you can "see" what is happening behind the scenes the more comfortable you will be using git from terminal	
+        * [git-it](https://github.com/jlord/git-it-electron/) is a great tutorial for getting used to git in terminal	
+        * [ungit](https://github.com/FredrikNoren/ungit) is an awesome tool that allows you to use your terminal almost like GitKraken	
+        * [ohmyz.sh](https://ohmyz.sh/) is another awesome plug-in to help you keep track of your git repositories without needing to type any commands!	
+        * For more study resource check out [git-github-practice](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Helpful-Resources)	
 
 
 ---
 
 ## Hand in Homework:
 
-Update the projects board with a card or move the card to the appropriate column.
-
+When you've finished the project and your bio, let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
 ---
 
 ## Homework Policy 
