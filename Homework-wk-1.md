@@ -23,6 +23,7 @@
 ## Hand in Homework:
 
 When you've finished the project and your bio, let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
+
 ---
 
 ## Homework Policy 
