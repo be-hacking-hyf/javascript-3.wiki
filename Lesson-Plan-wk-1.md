@@ -1,10 +1,10 @@
 ### Agenda
 * [Meet your coaches](#meet-your-coaches)
 * [Review Time](#review-time)
-* [Git Practice](#git-practice)
-* [DevTools 201](#devtools-201)
-* [The DOM](#the-dom)
-* [Homework Prep](#homework-prep)
+* [Create React App](#create-react-app)
+* [JSX](#jsx)
+* [React Components and Props](#react-components-and-props)
+* [Mounting React Components](#mounting-react-components)
 
 ---
 
@@ -19,48 +19,60 @@ New coaches meet & greet.
 ## Review Time
 
 Come ready with your questions!
-
 Some remarks from the homework.
 
 [TOP](#agenda)
 
 ---
 
-## Git Practice
 
-Split into small groups and try to to understand what happened in [bulit-with-branches](https://github.com/Toinne/built-with-branches).
+## Create-react-app
 
-Complete the exercises in your group.
+If you take a look at [package.json](./package.json) you will see a dependency on `react-scripts`.
+This package includes scripts and configuration used by [Create React App](https://create-react-app.dev/).
+[Create React App](https://create-react-app.dev/) provides us with every tool and a prebuild configuration we need to start developing with React.
+Includes but not limited to:
+- [Babel](https://babeljs.io/)
+- [Jest](https://jestjs.io/)
+- [ESLint](https://eslint.org/)
+- ... 
 
-[TOP](#agenda)
+Take a look at the test in [create-react-app.js](./src/__tests__/create-react-app.test.js) to get started with the exercise.
 
----
+## JSX
 
-## DevTools 201
+The recommended way of writing React is in JSX.    
+JSX is a syntax extension to JavaScript. 
+JSX may remind you of a template language, but it comes with the full power of JavaScript.
 
-* [Navigating directories from the browser](https://www.techjunkie.com/browse-and-open-folders-files-chrome/)
-* [Chrome Debugger](https://javascript.info/debugging-chrome)
-* [inspecting the DOM](https://developers.google.com/web/tools/chrome-devtools/dom)
+https://reactjs.org/docs/introducing-jsx.html      
 
-[TOP](#agenda)
+## React Components and Props
 
----
+Components let you split the UI into independent, reusable pieces, and think about each piece in isolation
 
-## The DOM
+https://reactjs.org/docs/components-and-props.html
 
+You can render a component with properties or props.
 
-Study the [DOM Manipulation exercises](https://github.com/be-hacking-hyf/javascript-3/tree/master/dom-manipulation) together
-
+https://reactjs.org/docs/components-and-props.html
 
 
-[TOP](#agenda)
+### Mounting React Components
+
+No fun without seeing anything right ?!
+Open the development server for your app with
+
+```
+yarn start
+```
 
 ---
 
 ## Homework Prep
 
-* Start an empty repository called ```practical-javascript```
+* Start an empty repository called ```react-week-1```
 * Create an issue for this week's project
-    * ```YourName: js-3, week 1 project```
+    * ```YourName: react, week 1 project```
 * Subscribe to [Practical Javascript](https://watchandcode.com/p/practical-javascript), this week's tutorial.
 * Study [built-with-branches](https://github.com/HackYourFutureBelgium/built-with-branches) to understand more of what we expect you to submit for this week's project
