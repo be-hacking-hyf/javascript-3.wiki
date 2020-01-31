@@ -1,13 +1,20 @@
-__Project planning__
-* Structured & incremental development
-* Refactoring
-* Using Git Branches
+__Create React App__
+* Writing tests
+* Understanding a build process
 
-__The DOM__
-* Inspecting the DOM
-* Manipulating the DOM
-* Using DOM components
+__JSX__
+* Understanding the difference between JSX and html
+* Learn syntax
+* Using variables inside jsx
 
-__Code Organization__
+__React Components__
+* How to create react components
+* What is and isn't a component
+
+__React Props__
+* User interface vs. Core app
+* Object Oriented Programming
+
+__Mounting component__
 * User interface vs. Core app
 * Object Oriented Programming
